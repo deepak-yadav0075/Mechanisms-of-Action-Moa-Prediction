@@ -665,10 +665,10 @@ See the [LICENSE](LICENSE) file for details.
 
 # 👨‍💻 Author
 
-**vickycodeswith**
+**deepak-yadav0075**
 
 GitHub:
-https://github.com/vickycodeswith
+https://github.com/deepak-yadav0075
 
 ---
 
@@ -676,7 +676,5 @@ https://github.com/vickycodeswith
 
 Consider giving the repository a ⭐ **Star** on GitHub and exploring the live application.
 
-### 🔗 Project Links
 
-* 📂 **[GitHub Repository](https://github.com/vickycodeswith/Mechanisms-of-Action-Moa-Prediction)**
 * 🚀 **[Live Streamlit App](https://mechanisms-of-action-moa-prediction-app.streamlit.app/)**
